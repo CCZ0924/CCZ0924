@@ -4,11 +4,11 @@
 
 - 🌱 I'm currently learning **Automation,Robotics and Machine Learning**
 
-- 📫 How to reach me **hec0924@whu.edu.cn**
+- 📫 How to reach me -> **hec0924@whu.edu.cn**
 
-- 👨‍💻 Watch my Vlogs (Mostly Competition Diaries) **[https://b23.tv/muVR1mt](https://b23.tv/muVR1mt)**
+- 👨‍💻 Watch my Vlogs (Mostly Competition Diaries)! -> **[https://b23.tv/muVR1mt](https://b23.tv/muVR1mt)**
 
-- 📝 View my Plogs (Mostly Photography Works) **[https://xhslink.com/m/1aSqIfyhn14](https://xhslink.com/m/1aSqIfyhn14)**
+- 📝 View my Plogs (Mostly Photography Works)! -> **[https://xhslink.com/m/1aSqIfyhn14](https://xhslink.com/m/1aSqIfyhn14)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
